@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "buildtexturer",
+	"version": "${version}",
+	"name": "BuildTexturer",
+	"description": "Texture walls easily: after each block you place, the next block is picked at random from the hotbar slots you chose.",
+	"authors": ["Yukasu"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.yukasu.buildtexturer.BuildTexturer"]
+	},
+	"mixins": ["buildtexturer.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.0",
+		"fabric-api": "*",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"key.category.buildtexturer.main": "BuildTexturer",
+	"key.buildtexturer.toggle": "Turn On/Off",
+	"key.buildtexturer.menu": "Open Menu",
+	"buildtexturer.on": "BuildTexturer on",
+	"buildtexturer.off": "BuildTexturer off",
+	"buildtexturer.state.on": "On",
+	"buildtexturer.state.off": "Off",
+	"buildtexturer.hint": "Click a slot to use it. Set its ratio with - and +.",
+	"buildtexturer.option.repeats": "Fewer repeats",
+	"buildtexturer.option.hud": "Slot markers",
+	"buildtexturer.preview": "Sample wall",
+	"buildtexturer.refresh": "Refresh",
+	"buildtexturer.empty": "Put blocks in the chosen slots",
+	"buildtexturer.not_block": "Not a block, will be skipped"
+}

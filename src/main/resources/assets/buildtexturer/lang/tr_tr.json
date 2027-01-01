@@ -1,0 +1,16 @@
+{
+	"key.category.buildtexturer.main": "BuildTexturer",
+	"key.buildtexturer.toggle": "Aç/Kapat",
+	"key.buildtexturer.menu": "Menüyü Aç",
+	"buildtexturer.on": "BuildTexturer açık",
+	"buildtexturer.off": "BuildTexturer kapalı",
+	"buildtexturer.state.on": "Açık",
+	"buildtexturer.state.off": "Kapalı",
+	"buildtexturer.hint": "Slota tıkla: seç/çıkar. - ve + ile oranını ayarla.",
+	"buildtexturer.option.repeats": "Tekrarı azalt",
+	"buildtexturer.option.hud": "Slot işaretleri",
+	"buildtexturer.preview": "Örnek duvar",
+	"buildtexturer.refresh": "Yenile",
+	"buildtexturer.empty": "Seçili slotlara blok koy",
+	"buildtexturer.not_block": "Blok değil, kullanılmaz"
+}

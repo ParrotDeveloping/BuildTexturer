@@ -1,0 +1,7 @@
+{
+	"required": true,
+	"package": "com.yukasu.buildtexturer.test.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": ["HiddenWindowMixin"],
+	"injectors": { "defaultRequire": 1 }
+}

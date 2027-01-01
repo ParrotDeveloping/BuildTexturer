@@ -1,0 +1,12 @@
+{
+	"schemaVersion": 1,
+	"id": "buildtexturer-test",
+	"version": "1.0.0",
+	"name": "BuildTexturer tests",
+	"environment": "client",
+	"entrypoints": {
+		"fabric-client-gametest": ["com.yukasu.buildtexturer.test.TexturerClientTest"]
+	},
+	"mixins": ["buildtexturer-test.mixins.json"],
+	"depends": { "buildtexturer": "*" }
+}
